@@ -13,7 +13,7 @@
 Each practice area will include …
 NOTE: Practice area overviews will be available outside of login.
 
-1. [Understanding OER](test)
+1. [Understanding OER|https://github.com/phylisebanner/OERCourse/wiki/Understanding-OER]
 1. Identifying, Finding, and Adopting OER
 1. Customizing and Integrating OER
 1. Creating, Licensing and Publishing OER
