@@ -1,5 +1,5 @@
-# Lead Author: Michael Daly
-# michael.daly@fmcc.edu
+### Lead Author: Michael Daly
+michael.daly@fmcc.edu
 
 # Introduction
 
